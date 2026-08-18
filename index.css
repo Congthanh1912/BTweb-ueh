@@ -1,6 +1,38 @@
 /* ===== LAYOUT THẺ KHUNG - CSS ===== */
 
-/* Box chung */
+/* Reset */
+body {
+    background: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* === THANH TRÊN & DƯỚI (full-width) === */
+
+.bar-top {
+    background: #9999cc;
+    height: 100px;
+}
+
+.bar-bottom {
+    background: #0066cc;
+    height: 100px;
+}
+
+/* Nền đỏ full-width cho hàng 2 */
+.bar-red-bg {
+    background: #ff0000;
+}
+
+/* === VÙNG NỘI DUNG (có padding 2 bên) === */
+
+.content-area {
+    padding-left: 8%;
+    padding-right: 8%;
+}
+
+/* === BOX CHUNG === */
+
 .box {
     display: flex;
     align-items: center;
@@ -8,54 +40,41 @@
     font-weight: bold;
     font-size: 16px;
     color: white;
-    border-radius: 2px;
 }
 
-/* === MÀU SẮC === */
+/* === MÀU SẮC CÁC BLOCK === */
 
-/* Thanh tím trên cùng */
-.box-purple {
-    background-color: #9999e0;
-}
-
-/* Đỏ 2 bên */
-.box-red {
-    background-color: #ff0000;
-}
-
-/* Vàng */
+/* Vàng/cam - hàng 2 */
 .box-yellow {
-    background-color: #ffc107;
+    background: #ffa500;
 }
 
 /* Xanh lá lớn */
 .box-green {
-    background-color: #00a854;
+    background: #00a854;
 }
 
-/* Cam */
-.box-orange {
-    background-color: #ffa500;
+/* Cam nhạt (góc phải trên) */
+.box-orange-light {
+    background: #ffcc66;
 }
 
-/* Tím đậm */
-.box-purple-dark {
-    background-color: #800080;
+/* Tím (góc phải, dưới cam nhạt) */
+.box-purple {
+    background: #7b2d8e;
 }
 
-/* Cyan */
+/* Cyan (góc trái dưới) */
 .box-cyan {
-    background-color: #80f0ff;
-    color: #333;
+    background: #80e5ff;
 }
 
-/* Xanh chuối / Lime */
+/* Cam (dưới cyan) */
+.box-orange {
+    background: #ffa500;
+}
+
+/* Xanh chuối / Lime (phải dưới) */
 .box-lime {
-    background-color: #c8f000;
-    color: #666;
-}
-
-/* Xanh dương đậm dưới cùng */
-.box-blue {
-    background-color: #0074d9;
+    background: #ccff00;
 }
