@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Thẻ Khung - Bootstrap</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- THANH TRÊN: Xanh tím nhạt, full-width -->
+    <div class="bar-top"></div>
+
+    <!-- HÀNG ĐỎ + VÀNG: Nền đỏ full-width, vàng bên trong -->
+    <div class="bar-red-bg">
+        <div class="content-area">
+            <div class="box box-yellow" style="height: 50px;">FIX</div>
+        </div>
+    </div>
+
+    <!-- NỘI DUNG CHÍNH (nền trắng, có margin 2 bên) -->
+    <div class="content-area">
+
+        <!-- Hàng trên: Xanh lá (col-8) + Cam/Tím (col-4) -->
+        <div class="row g-0">
+            <div class="col-8">
+                <div class="box box-green" style="height: 150px;">FIX</div>
+            </div>
+            <div class="col-4">
+                <!-- Cam nhạt trên -->
+                <div class="box box-orange-light" style="height: 75px;">FIX</div>
+                <!-- Tím dưới - hẹp hơn, căn phải -->
+                <div>
+                    <div class="box box-purple" style="height: 75px; margin-left: auto;">FIX</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hàng dưới: Cyan/Cam (col-3) + Xanh chuối (col-9) -->
+        <div class="row g-0">
+            <div class="col-3">
+                <!-- Cyan trên -->
+                <div class="box box-cyan" style="height: 200px;">FIX</div>
+                <!-- Cam dưới -->
+                <div class="box box-orange" style="height: 200px;">FIX</div>
+            </div>
+            <div class="col-9">
+                <!-- Xanh chuối cao, bằng tổng cyan + gap + cam -->
+                <div class="box box-lime" style="height: 400px;">FIX</div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- THANH DƯỚI: Xanh dương đậm, full-width -->
+    <div class="bar-bottom"></div>
+
+</body>
+
+</html>

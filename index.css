@@ -1,0 +1,61 @@
+/* ===== LAYOUT THẺ KHUNG - CSS ===== */
+
+/* Box chung */
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+    border-radius: 2px;
+}
+
+/* === MÀU SẮC === */
+
+/* Thanh tím trên cùng */
+.box-purple {
+    background-color: #9999e0;
+}
+
+/* Đỏ 2 bên */
+.box-red {
+    background-color: #ff0000;
+}
+
+/* Vàng */
+.box-yellow {
+    background-color: #ffc107;
+}
+
+/* Xanh lá lớn */
+.box-green {
+    background-color: #00a854;
+}
+
+/* Cam */
+.box-orange {
+    background-color: #ffa500;
+}
+
+/* Tím đậm */
+.box-purple-dark {
+    background-color: #800080;
+}
+
+/* Cyan */
+.box-cyan {
+    background-color: #80f0ff;
+    color: #333;
+}
+
+/* Xanh chuối / Lime */
+.box-lime {
+    background-color: #c8f000;
+    color: #666;
+}
+
+/* Xanh dương đậm dưới cùng */
+.box-blue {
+    background-color: #0074d9;
+}
